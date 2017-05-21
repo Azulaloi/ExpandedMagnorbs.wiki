@@ -1,10 +1,10 @@
 All Magnorb sets use dynamicnorb.lua. These are the special parameters defined in a Magnorbs .activeitem file.
 
-Parameter: orbTotal
+Parameter: orbTotal  
 
-_"orbTotal" : int,_
+_"orbTotal" : int,_  
 
-Defines quantity of orbs. All orbs must have defined animation states in .animation file.
+Defines quantity of orbs. All orbs must have defined animation states in .animation file.  
 
 Empty field will result in nil error. Must be defined. Valid values are 0 to 6.
 
