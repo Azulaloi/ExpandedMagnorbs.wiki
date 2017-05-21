@@ -1,5 +1,5 @@
 Welcome to the ExpandedMagnorbs wiki!
 
-dynamicnorb.lua functions
+[dynamicnorb.lua  Functions](https://github.com/Azulaloi/ExpandedMagnorbs/wiki/DynamicNorb-Documentation)
 
 dynamicprojectile.lua functions
