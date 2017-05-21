@@ -1,6 +1,6 @@
 All Magnorb sets use dynamicnorb.lua. These are the special parameters defined in a Magnorbs .activeitem file.
 
-Parameter: orbTotal  
+### Parameter: orbTotal  
 
 _"orbTotal" : int,_  
 
@@ -9,7 +9,7 @@ Defines quantity of orbs. All orbs must have defined animation states in .animat
 Empty field will result in nil error. Must be defined. Valid values are 0 to 6.
 
 
-Parameter: shieldLock
+### Parameter: shieldLock
 
 _"shieldLock" : bool,_
 
@@ -18,7 +18,7 @@ True response disables shield function.
 May be left undefined, which is treated as false.
 
 
-Parameter: shieldRotateValue
+### Parameter: shieldRotateValue
 
 _"shieldRotateValue" : float,_
 
@@ -31,7 +31,7 @@ A value of 1 does not diverge from center.
 With two magnorbs, >1 diverges upwards, while <1 diverges downwards.
 
 
-Parameter: shieldSpacingQ
+### Parameter: shieldSpacingQ
 
 _"shieldSpacingQ" : float,_
 
