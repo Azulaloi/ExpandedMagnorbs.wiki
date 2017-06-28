@@ -17,6 +17,17 @@ True response disables shield function.
 
 May be left undefined, which is treated as false.
 
+### Parameter: noPoly
+
+
+### Parameter: shieldHealth
+
+
+### Parameter: shieldKnockback
+
+
+### Parameter: shieldEnergyCost
+
 
 ### Parameter: shieldRotateValue
 
@@ -40,5 +51,25 @@ Uses arcane mathematics to determine spacing between shield components.
 May be left undefined, which defaults to 1. This produces desirable spacing with 3 magnorbs.
 
 Fe set has 5 magnorbs and uses a value of 1.2. FeS has 6 magnorbs and uses a value of 1.27.
+
+
+### Parameter: emitterQuantity
+
+
+### Parameter: ward
+
+
+### Parameter: wardEffectQuantity
+
+
+### Parameter: wardEffectX
+
+
+### Parameter: doesDamage
+
+
+### Parameter: contactDamage
+
+
 
 
