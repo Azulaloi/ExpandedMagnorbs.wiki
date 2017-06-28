@@ -1,0 +1,2 @@
+### Lodestones
+### Outpost NPC
